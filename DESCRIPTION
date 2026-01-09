@@ -11,8 +11,7 @@ Depends:
 Imports:
   ggplot2 (>= 1.0.0),
   dplyr (>= 0.4.3),
-  lazyeval (>= 0.1.10),
-  tibble 
+  rlang
 URL: https://github.com/tinyheero/cofeatureR
 BugReports: https://github.com/tinyheero/cofeatureR/issues
 License: GPL-3
